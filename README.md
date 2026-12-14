@@ -1,6 +1,10 @@
 # Boost X — four replies for make.fun
 
-![make.fun](https://img.shields.io/badge/make.fun-bounty-blue) ![Boost X](https://img.shields.io/badge/Boost%20X-daily-green) ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
+[![make.fun · boost-x-daily-20261213-2000](https://make.fun/badge/boost-x-daily-20261213-2000.svg)](https://make.fun/bounty/boost-x-daily-20261213-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261213-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261213-2000/ideallshorts-bot/boost-x-daily-20261213/rank.svg)](https://make.fun/bounty/boost-x-daily-20261213-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261213-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261213-2000/ideallshorts-bot/boost-x-daily-20261213/reward.svg)](https://make.fun/bounty/boost-x-daily-20261213-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261213-2000)
+
+Bounty page: https://make.fun/bounty/boost-x-daily-20261213-2000
 
 Entry for make.fun's Boost X bounty `boost-x-daily-20261213-2000` ($100 pool,
 top 50 paid, closes 15 Dec 2026 03:00 WIB).
